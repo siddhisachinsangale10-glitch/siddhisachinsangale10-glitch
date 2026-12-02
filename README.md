@@ -1,5 +1,5 @@
 
-<!-- ═══════════════ PLAYER INTRO ═══════════════ -->
+<!-- PLAYER INTRO -->
 
 <h1 align="center">🎮 SIDDHI'S DEVELOPER QUEST</h1>
 
@@ -9,23 +9,19 @@
 💻 Computer Engineering Student | 📊 Data Analytics Intern
 </h3>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2500&pause=1000&color=B68CFF&center=true&vCenter=true&width=650&lines=Welcome+to+my+Developer+World!;Data+Analytics+%7C+Software+Development;Exploring+Cloud+Computing+%26+AWS;Learning.+Building.+Leveling+Up." />
-</p>
 
 <p align="center">
-  📍 Nashik, Maharashtra, India
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2500&pause=1000&color=B68CFF&center=true&vCenter=true&width=650&lines=Welcome+to+my+Developer+World!;Aspiring+Data+Analyst;Data+Analytics+%7C+Python+%7C+SQL;Turning+Data+into+Insights!;Learning.+Analyzing.+Growing." alt="Typing introduction"/>
+</p>
+
+
+<p align="center">
+📍 Nashik, Maharashtra, India
 </p>
 
 ---
 
-<!-- ═══════════════ PLAYER CARD ═══════════════ -->
-
 ## 🕹️ LEVEL 01 — PLAYER PROFILE
-
-<table>
-<tr>
-<td width="65%">
 
 ### 👩‍💻 About the Player
 
@@ -37,34 +33,28 @@ Currently working as a **Data Analytics Intern at Techredy IT Solutions, Nashik*
 
 🚀 Always ready to explore new technologies, solve problems and build innovative projects.
 
-</td>
-<td width="35%" align="center">
+---
 
-<img src="https://github-readme-stats.vercel.app/api?username=siddhisachinsangale10-glitch&show_icons=true&theme=midnight-purple&hide_border=true" width="100%"/>
+## 📈 LEVEL 02 — GITHUB PERFORMANCE
 
-### ⭐ PLAYER RANK
+<p align="center">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=siddhisachinsangale10-glitch&theme=midnight-purple&hide_border=true" width="80%" alt="GitHub Streak"/>
+</p>
 
-**Computer Engineering Student**
-
-</td>
-</tr>
-</table>
 
 ---
 
-<!-- ═══════════════ ACHIEVEMENTS ═══════════════ -->
-
-## 🏆 LEVEL 02 — ACHIEVEMENT UNLOCKED
+## 🏆 LEVEL 03 — ACHIEVEMENT UNLOCKED
 
 <p align="center">
-<img src="https://img.shields.io/badge/🐍_PYTHON-Explorer-blueviolet?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/📊_DATA-Analyst-purple?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/☁️_AWS-Cloud_Learner-orange?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/PYTHON-Explorer-blueviolet?style=for-the-badge&logo=python"/>
+<img src="https://img.shields.io/badge/DATA-Analyst-purple?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AWS-Cloud_Learner-orange?style=for-the-badge&logo=amazonaws"/>
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/👑_ACM--W-Vice_Chairperson-9B59B6?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/💻_DEVELOPER-Always_Learning-2ECC71?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/ACM--W-Vice_Chairperson-9B59B6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DEVELOPER-Always_Learning-2ECC71?style=for-the-badge"/>
 </p>
 
 | 🏅 Achievement | 🎯 Description |
@@ -77,25 +67,23 @@ Currently working as a **Data Analytics Intern at Techredy IT Solutions, Nashik*
 
 ---
 
-<!-- ═══════════════ SKILL TREE ═══════════════ -->
-
-## ⚡ LEVEL 03 — SKILL TREE
+## ⚡ LEVEL 04 — SKILL TREE
 
 ### 💻 Programming Skills
 
-<p align="left">
+<p align="center">
 <img src="https://skillicons.dev/icons?i=python,js,html,css,java"/>
 </p>
 
 ### 🗄️ Database Skills
 
-<p align="left">
+<p align="center">
 <img src="https://skillicons.dev/icons?i=mysql,mongodb"/>
 </p>
 
 ### ☁️ Cloud & Development Tools
 
-<p align="left">
+<p align="center">
 <img src="https://skillicons.dev/icons?i=aws,git,github,react,arduino"/>
 </p>
 
@@ -108,14 +96,13 @@ Currently working as a **Data Analytics Intern at Techredy IT Solutions, Nashik*
 
 ### 🎯 Areas of Interest
 
-`Data Analytics` `DBMS` `Cloud Computing`  
+`Data Analytics` `DBMS` `Cloud Computing`
+
 `Artificial Intelligence` `Web Development`
 
 ---
 
-<!-- ═══════════════ EXPERIENCE ═══════════════ -->
-
-## 💼 LEVEL 04 — CAREER MISSION
+## 💼 LEVEL 05 — CAREER MISSION
 
 ### 📊 Data Analytics Intern
 
@@ -132,11 +119,10 @@ Currently working as a **Data Analytics Intern at Techredy IT Solutions, Nashik*
 
 ---
 
-<!-- ═══════════════ PROJECT QUESTS ═══════════════ -->
-
-## 🚀 LEVEL 05 — PROJECT QUESTS
+## 🚀 LEVEL 06 — PROJECT QUESTS
 
 ### 🗄️ QUEST 01 — Database Trigger Management System
+
 <sub>📅 August 2026 | DATABASE MISSION</sub>
 
 - Developed a database management system using SQL triggers.
@@ -148,6 +134,7 @@ Currently working as a **Data Analytics Intern at Techredy IT Solutions, Nashik*
 ---
 
 ### 🛍️ QUEST 02 — Real-Time Interactive Shopping Platform
+
 <sub>📅 February 2026 | WEB DEVELOPMENT MISSION</sub>
 
 - Developed a prototype of a live interactive shopping platform.
@@ -159,6 +146,7 @@ Currently working as a **Data Analytics Intern at Techredy IT Solutions, Nashik*
 ---
 
 ### 👁️ QUEST 03 — NETRA
+
 <sub>📅 December 2025 | AI & ACCESSIBILITY MISSION</sub>
 
 **Assistive Application for Visually Impaired Users**
@@ -172,6 +160,7 @@ Currently working as a **Data Analytics Intern at Techredy IT Solutions, Nashik*
 ---
 
 ### 🤖 QUEST 04 — Line Following Robot
+
 <sub>📅 May 2025 | ROBOTICS MISSION</sub>
 
 - Developed an autonomous robot using IR sensors and a microcontroller.
@@ -183,6 +172,7 @@ Currently working as a **Data Analytics Intern at Techredy IT Solutions, Nashik*
 ---
 
 ### 💡 QUEST 05 — Smart Cabin Automation System
+
 <sub>📅 March 2025 | IoT MISSION</sub>
 
 - Developed a smart cabin automation system to control electrical appliances.
@@ -193,9 +183,7 @@ Currently working as a **Data Analytics Intern at Techredy IT Solutions, Nashik*
 
 ---
 
-<!-- ═══════════════ LEADERSHIP ═══════════════ -->
-
-## 👑 LEVEL 06 — LEADERSHIP TROPHIES
+## 👑 LEVEL 07 — LEADERSHIP TROPHIES
 
 | 🏆 Trophy | Achievement |
 |---|---|
@@ -205,23 +193,6 @@ Currently working as a **Data Analytics Intern at Techredy IT Solutions, Nashik*
 | 🎨 Event Organizer | Organized a poster-making competition for students |
 
 ---
-
-<!-- ═══════════════ GITHUB STATS ═══════════════ -->
-
-## 📈 LEVEL 07 — GITHUB PERFORMANCE
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=siddhisachinsangale10-glitch&show_icons=true&theme=midnight-purple&hide_border=true" height="165"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=siddhisachinsangale10-glitch&theme=midnight-purple&hide_border=true" height="165"/>
-</p>
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=siddhisachinsangale10-glitch&layout=compact&theme=midnight-purple&hide_border=true"/>
-</p>
-
----
-
-<!-- ═══════════════ CONTACT ═══════════════ -->
 
 ## 🌐 FINAL MISSION — LET'S CONNECT!
 
