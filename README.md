@@ -36,15 +36,6 @@ Currently working as a **Data Analytics Intern at Techredy IT Solutions, Nashik*
 
 ---
 
-## 🏆 Achievements & Recognition
-
-<p align="center">
-<img src="https://img.shields.io/badge/DATA-Analyst-purple?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/ACM--W-Vice_Chairperson-9B59B6?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/DEVELOPER-Always_Learning-2ECC71?style=for-the-badge"/>
-</p>
----
-
 ## ⚡ Technical Skills
 
 ### 💻 Programming Languages
