@@ -43,13 +43,6 @@ Currently working as a **Data Analytics Intern at Techredy IT Solutions, Nashik*
 <img src="https://img.shields.io/badge/ACM--W-Vice_Chairperson-9B59B6?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/DEVELOPER-Always_Learning-2ECC71?style=for-the-badge"/>
 </p>
-
-| 🏅 Achievement | 🎯 Description |
-|---|---|
-| 📊 Data Analyst | Working with datasets and generating insights |
-| 👑 Community Leader | ACM-W Vice Chairperson |
-| 🚀 Project Builder | Developing practical projects |
-
 ---
 
 ## ⚡ Technical Skills
